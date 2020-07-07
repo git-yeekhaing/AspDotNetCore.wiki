@@ -19,11 +19,10 @@ The ASP.NET Core provides a unified programming model for developing both Web ap
 In the ASP.NET Core Web API application, the controller action method is going to return JsonResult. At the same time if it is ASP.NET Core Web application, then the return type of the controller action method is going to be ViewResult.  
 
 1. Extensible Framework:  
-The ASP.NET Core MVC Framework is designed to be highly extensible.  
-
-1. View Components
-1. Tag Helpers
-1. Routing  
+The ASP.NET Core MVC Framework is designed to be highly extensible.
+*  View Components
+*  Tag Helpers
+*  Routing  
 
 1. Dependency Injection:  
 One of the most important used design patterns in the real-time application is Dependency Injection Design Pattern. And more importantly, the ASP.NET Core framework provides the inbuilt support for dependency injection design pattern.  
