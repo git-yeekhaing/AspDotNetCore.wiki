@@ -20,18 +20,19 @@ In the ASP.NET Core Web API application, the controller action method is going t
 
 1. Extensible Framework:  
 The ASP.NET Core MVC Framework is designed to be highly extensible.  
+
 1. View Components
 1. Tag Helpers
 1. Routing  
 
-**Dependency Injection:**  
+1. Dependency Injection:  
 One of the most important used design patterns in the real-time application is Dependency Injection Design Pattern. And more importantly, the ASP.NET Core framework provides the inbuilt support for dependency injection design pattern.  
 
-**Testing made Maintainability:**  
+1. Testing made Maintainability:  
 can easily test and maintain the applications developed using the ASP.NET Core MVC framework.  
 allows you to separate different parts of your application into independent pieces and it also allows you to test them independently  
 The Testing frameworks such as xUnit and MOQ can be easily integrated into ASP.NET Core MVC application for simulating any scenario.  
 
-**Handling Request and Response Pipeline:**  
+1. Handling Request and Response Pipeline:   
 We can handle the request and response in the ASP.NET Core application by using the new Middleware Components.  
 If you want then also you can create your own middleware components and use it in the request-response pipeline.
