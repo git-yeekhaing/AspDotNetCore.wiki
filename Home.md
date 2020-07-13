@@ -42,4 +42,51 @@ If you want then also you can create your own middleware components and use it i
 1. API Template: 
 1. Web Application Template:
 1. Razor Class Library (RCL): 
-1. Angular, React.js, React.js and Redux:
+1. Angular, React.js, React.js and Redux:  
+
+ASP.NET Core Project File  
+The ASP.NET Core Project File does not contain any references for folder or file.As soon as you add a file or folder using the file explorer, it immediately displayed in the solution explorer.  
+
+**How we can Edit the Project File in Previous Versions of ASP.NET:**  
+In our previous versions of ASP.NET Framework, in order to edit the project file, we need to follow the following steps  
+
+1. First, we need to unload the project
+1. Then we need to edit the project file
+1. Once we edit the file then we need to save the project file
+1. Then reload the project.  
+
+But with ASP.NET Core we can edit the project file without unloading the project.  
+![main methods](https://dotnettutorials.net/wp-content/uploads/2019/01/c-users-pranaya-pictures-compressed-create-web-ho-768x90.png)  
+
+Within the Main() method, on this IWebHostBuilder object, the Build() method is called which actually builds a web host. Then it hosts our asp.net core web application within that Web Host.
+
+Finally, on the web host, we called the Run() method, which actually runs the web application and it starts listening to the incoming HTTP requests.  
+
+**CreateWebHostBuilder()** method calls the static **CreateDefaultBuilder()** method  of the **WebHost** class. The **CreateDefaultBuilder()** method creates a web host with the default configurations.  
+
+Behind the scene, to create a web host, the **CreateDefaultBuilder()** method does several things. In the next article, we will discuss the CreateDefaultBuilder() method in detail.  
+
+For now, just understand that the CreateDefaultBuilder() method sets up a web host with default configurations.  
+
+**ASP.NET Core InProcess Hosting in Detail**  
+When we execute an ASP.NET core application then the .NET runtime looks for the Main() method. The Main() method is the entry point for the .net core application to execute.  
+
+In case of InProcess hosting (i.e. when the CreateDefaultBuilder() sees the value as InProcess for the AspNetCoreHostingModel element in the project file), behind the scene the CreateDefaultBuilder() method internally calls the UseIIS() method. Then host the application inside the IIS worker process (i.e. w3wp.exe for IIS and iisexpress.exe for IISExpress).  
+
+From the performance point of view, the InProcess hosting model delivers significantly higher request throughput than the OutOfProcess hosting model.  
+
+**The OutOfProcess hosting**  
+There are 2 web servers  
+1. An internal web server  and
+1. One external web server.
+The internal web server is called as **Kestrel** and the external web server can be **IIS, Nginx or Apache**.  
+
+With the InProcess hosting model, there is only one web server i.e. the IIS. So, in the case of the InProcess hosting model, we do not have the performance penalty for navigating the requests between the internal and external web servers. This is the reason why the InProcess hosting model delivers significantly higher request throughput than the OutOfProcess hosting model.  
+![InProcess Hosting](https://dotnettutorials.net/wp-content/uploads/2019/01/InProcess-Hosting-in-ASP.NET-Core-768x320.png)  
+
+
+
+
+
+
+
