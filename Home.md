@@ -34,4 +34,12 @@ The Testing frameworks such as xUnit and MOQ can be easily integrated into ASP.N
 
 1. Handling Request and Response Pipeline:   
 We can handle the request and response in the ASP.NET Core application by using the new Middleware Components.  
-If you want then also you can create your own middleware components and use it in the request-response pipeline.
+If you want then also you can create your own middleware components and use it in the request-response pipeline.  
+
+**Project templates in ASP.NET Core Application**  
+1. Empty Project Template:
+1. Web Application (Model-View-Controller) Template: 
+1. API Template: 
+1. Web Application Template:
+1. Razor Class Library (RCL): 
+1. Angular, React.js, React.js and Redux:
