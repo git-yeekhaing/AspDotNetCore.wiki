@@ -84,6 +84,19 @@ The internal web server is called as **Kestrel** and the external web server can
 With the InProcess hosting model, there is only one web server i.e. the IIS. So, in the case of the InProcess hosting model, we do not have the performance penalty for navigating the requests between the internal and external web servers. This is the reason why the InProcess hosting model delivers significantly higher request throughput than the OutOfProcess hosting model.  
 ![InProcess Hosting](https://dotnettutorials.net/wp-content/uploads/2019/01/InProcess-Hosting-in-ASP.NET-Core-768x320.png)  
 
+**How to Configure the OutofProcess Hosting in ASP.NET Core Application?**  
+
+**Way1:**  
+you just need to add the <AspNetCoreHostingModel> element to the applications project file with a value of OutOfProcess  
+
+**Way2:**  
+The default hosting in ASP.NET Core is OutOfProcess Hosting. That means if you remove the <AspNetCoreHostingModel> element from the application’s project file, then by default OutOfProcess hosting will be used.  
+
+**What is Out of Process Hosting in ASP.NET Core?**  
+1. An internal webserver which is the Kestrel web Server
+1. And an external web server which can be IIS, Apache, and Nginx.  
+
+
 
 
 
