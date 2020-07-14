@@ -109,5 +109,31 @@ This is because the reverse proxy server provides an additional layer of configu
 Can we run an asp.net core application without using the built-in kestrel web server?  
 YES. When we use the InProcess Hosting model, then the application is hosted inside the IIS worker process i.e. w3wp.exe in the case of IIS and iisexpress.exe in the case of IIS Express. That means the Kestrel Web Server is not used with the InProcess hosting model.  
 
+**ASP.NET Core launchSettings.json file**  
+The settings that are present within this file are going to be used when we run the .NET core application either from Visual Studio or by using .NET Core CLI.  
+The most important point that you need to keep in mind is this launchSettings.json file is only used within the local development machine. That means this file is not required when we publishing the asp.net core application to the production server.  
+**Generally, in the ASP.NET Core application, the configuration settings are going to be stored in the appsettings.json file.**  
+run the application from Visual Studio CTRL + F5 or just F5 = by default the profile with “commandName”: “IISExpress” is going to be used.  
+if you run the ASP.NET Core application using .NET Core CLI (i.e. dotnet run command), then the profile with the “commandName”: “Project” is going to be used.  
+The value of the commandName property of the launchSettings.json file can be any one of the following.  
+1. IISExpress
+1. IIS
+1. Project  
+![internal and external web server](https://dotnettutorials.net/wp-content/uploads/2019/01/c-users-pranaya-pictures-compressed-internal-and.png)  
 
+**What is the Default Orders of reading the configuration sources?**
+The default orders in which the various configuration sources are read for the same key are as follows  
+1. appsettings.json, 
+1. appsettings.{Environment}.json here we use appsettings.development.json
+1. User secrets
+1. Environment variables
+1. Command-line arguments  
 
+**ASP.NET Core Middleware Components**  
+The ASP.NET Core Middleware Components are the software components (C# Classes) that are assembled into the application pipeline to handle the HTTP Requests and Responses. Each middleware component in ASP.NET Core Application performs the following tasks.  
+1. Chooses whether to pass the HTTP Request to the next component in the pipeline.
+1. Can perform work before and after the next component in the pipeline.
+
+**Reference**  
+[middleware in dotnetcore](https://dotnettutorials.net/lesson/asp-net-core-middleware-components/)
+ 
