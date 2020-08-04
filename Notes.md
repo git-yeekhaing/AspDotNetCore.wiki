@@ -16,6 +16,6 @@
 1. Chooses whether to pass the HTTP Request to the next component in the pipeline.
 1. Can perform work before and after the next component in the pipeline.  
 
-_- you need to configure the Middleware components within the Configure() method of the Startup class which is present within the Startup.cs file. _
-_- This is the class that is going to run when the application starts._
+- you need to configure the Middleware components within the Configure() method of the Startup class which is present within the Startup.cs file. 
+- This is the class that is going to run when the application starts.
 
